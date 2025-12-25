@@ -1,0 +1,14 @@
+[19-Dec-2025 01:45:56 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.0.30. in /home1/pcszyzdf/cardiodb.mikro.pk/cardiodb/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home1/pcszyzdf/cardiodb.mikro.pk/cardiodb/vendor/composer/autoload_real.php(25): require()
+#1 /home1/pcszyzdf/cardiodb.mikro.pk/cardiodb/vendor/autoload.php(22): ComposerAutoloaderInitc514d8f7b9fc5970bdd94287905ef584::getLoader()
+#2 /home1/pcszyzdf/cardiodb.mikro.pk/cardiodb/public/index.php(14): require('/home1/pcszyzdf...')
+#3 {main}
+  thrown in /home1/pcszyzdf/cardiodb.mikro.pk/cardiodb/vendor/composer/platform_check.php on line 22
+[19-Dec-2025 01:45:58 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.0.30. in /home1/pcszyzdf/cardiodb.mikro.pk/cardiodb/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home1/pcszyzdf/cardiodb.mikro.pk/cardiodb/vendor/composer/autoload_real.php(25): require()
+#1 /home1/pcszyzdf/cardiodb.mikro.pk/cardiodb/vendor/autoload.php(22): ComposerAutoloaderInitc514d8f7b9fc5970bdd94287905ef584::getLoader()
+#2 /home1/pcszyzdf/cardiodb.mikro.pk/cardiodb/public/index.php(14): require('/home1/pcszyzdf...')
+#3 {main}
+  thrown in /home1/pcszyzdf/cardiodb.mikro.pk/cardiodb/vendor/composer/platform_check.php on line 22
